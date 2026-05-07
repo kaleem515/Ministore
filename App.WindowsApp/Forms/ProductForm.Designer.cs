@@ -29,6 +29,9 @@
         private void InitializeComponent()
         {
             panel1 = new Panel();
+            pnlbottomproduct = new Panel();
+            btncancel = new Button();
+            btnsave = new Button();
             tblproductform = new TableLayoutPanel();
             lblname = new Label();
             lblcategory = new Label();
@@ -36,20 +39,17 @@
             lblstock = new Label();
             lblstatus = new Label();
             lblid = new Label();
-            tbname = new TextBox();
-            cbcategory = new ComboBox();
             nudprice = new NumericUpDown();
-            nudstock = new NumericUpDown();
             cbstatus = new ComboBox();
             tbid = new TextBox();
-            pnlbottomproduct = new Panel();
-            btnsave = new Button();
-            btncancel = new Button();
+            cbcategory = new ComboBox();
+            tbname = new TextBox();
+            nudstock = new NumericUpDown();
             panel1.SuspendLayout();
+            pnlbottomproduct.SuspendLayout();
             tblproductform.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)nudprice).BeginInit();
             ((System.ComponentModel.ISupportInitialize)nudstock).BeginInit();
-            pnlbottomproduct.SuspendLayout();
             SuspendLayout();
             // 
             // panel1
@@ -61,6 +61,40 @@
             panel1.Name = "panel1";
             panel1.Size = new Size(800, 450);
             panel1.TabIndex = 0;
+            // 
+            // pnlbottomproduct
+            // 
+            pnlbottomproduct.Controls.Add(btncancel);
+            pnlbottomproduct.Controls.Add(btnsave);
+            pnlbottomproduct.Dock = DockStyle.Bottom;
+            pnlbottomproduct.Location = new Point(0, 350);
+            pnlbottomproduct.Name = "pnlbottomproduct";
+            pnlbottomproduct.Size = new Size(800, 100);
+            pnlbottomproduct.TabIndex = 0;
+            // 
+            // btncancel
+            // 
+            btncancel.BackColor = SystemColors.Control;
+            btncancel.Image = Properties.Resources.icons8_cancel_24;
+            btncancel.Location = new Point(419, 55);
+            btncancel.Name = "btncancel";
+            btncancel.Size = new Size(75, 28);
+            btncancel.TabIndex = 0;
+            btncancel.Text = "Cancel";
+            btncancel.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btncancel.UseVisualStyleBackColor = false;
+            // 
+            // btnsave
+            // 
+            btnsave.BackColor = SystemColors.Control;
+            btnsave.Image = Properties.Resources.icons8_save_24;
+            btnsave.Location = new Point(648, 52);
+            btnsave.Name = "btnsave";
+            btnsave.Size = new Size(75, 31);
+            btnsave.TabIndex = 1;
+            btnsave.Text = "Save";
+            btnsave.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btnsave.UseVisualStyleBackColor = false;
             // 
             // tblproductform
             // 
@@ -90,7 +124,7 @@
             tblproductform.RowStyles.Add(new RowStyle(SizeType.Percent, 16.666666F));
             tblproductform.RowStyles.Add(new RowStyle(SizeType.Percent, 16.666666F));
             tblproductform.Size = new Size(800, 215);
-            tblproductform.TabIndex = 0;
+            tblproductform.TabIndex = 1;
             // 
             // lblname
             // 
@@ -146,34 +180,12 @@
             lblid.TabIndex = 5;
             lblid.Text = "ID";
             // 
-            // tbname
-            // 
-            tbname.Location = new Point(163, 3);
-            tbname.Name = "tbname";
-            tbname.Size = new Size(594, 23);
-            tbname.TabIndex = 6;
-            // 
-            // cbcategory
-            // 
-            cbcategory.FormattingEnabled = true;
-            cbcategory.Location = new Point(163, 38);
-            cbcategory.Name = "cbcategory";
-            cbcategory.Size = new Size(594, 23);
-            cbcategory.TabIndex = 7;
-            // 
             // nudprice
             // 
             nudprice.Location = new Point(163, 73);
             nudprice.Name = "nudprice";
             nudprice.Size = new Size(594, 23);
             nudprice.TabIndex = 8;
-            // 
-            // nudstock
-            // 
-            nudstock.Location = new Point(163, 108);
-            nudstock.Name = "nudstock";
-            nudstock.Size = new Size(594, 23);
-            nudstock.TabIndex = 9;
             // 
             // cbstatus
             // 
@@ -190,39 +202,27 @@
             tbid.Size = new Size(594, 23);
             tbid.TabIndex = 11;
             // 
-            // pnlbottomproduct
+            // cbcategory
             // 
-            pnlbottomproduct.Controls.Add(btncancel);
-            pnlbottomproduct.Controls.Add(btnsave);
-            pnlbottomproduct.Dock = DockStyle.Bottom;
-            pnlbottomproduct.Location = new Point(0, 350);
-            pnlbottomproduct.Name = "pnlbottomproduct";
-            pnlbottomproduct.Size = new Size(800, 100);
-            pnlbottomproduct.TabIndex = 1;
+            cbcategory.FormattingEnabled = true;
+            cbcategory.Location = new Point(163, 38);
+            cbcategory.Name = "cbcategory";
+            cbcategory.Size = new Size(594, 23);
+            cbcategory.TabIndex = 7;
             // 
-            // btnsave
+            // tbname
             // 
-            btnsave.BackColor = SystemColors.Control;
-            btnsave.Image = Properties.Resources.icons8_save_24;
-            btnsave.Location = new Point(648, 52);
-            btnsave.Name = "btnsave";
-            btnsave.Size = new Size(75, 31);
-            btnsave.TabIndex = 0;
-            btnsave.Text = "Save";
-            btnsave.TextImageRelation = TextImageRelation.ImageBeforeText;
-            btnsave.UseVisualStyleBackColor = false;
+            tbname.Location = new Point(163, 3);
+            tbname.Name = "tbname";
+            tbname.Size = new Size(594, 23);
+            tbname.TabIndex = 6;
             // 
-            // btncancel
+            // nudstock
             // 
-            btncancel.BackColor = SystemColors.Control;
-            btncancel.Image = Properties.Resources.icons8_cancel_24;
-            btncancel.Location = new Point(419, 55);
-            btncancel.Name = "btncancel";
-            btncancel.Size = new Size(75, 28);
-            btncancel.TabIndex = 1;
-            btncancel.Text = "Cancel";
-            btncancel.TextImageRelation = TextImageRelation.ImageBeforeText;
-            btncancel.UseVisualStyleBackColor = false;
+            nudstock.Location = new Point(163, 108);
+            nudstock.Name = "nudstock";
+            nudstock.Size = new Size(594, 23);
+            nudstock.TabIndex = 9;
             // 
             // ProductForm
             // 
@@ -233,11 +233,11 @@
             Name = "ProductForm";
             Text = "ProductForm";
             panel1.ResumeLayout(false);
+            pnlbottomproduct.ResumeLayout(false);
             tblproductform.ResumeLayout(false);
             tblproductform.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)nudprice).EndInit();
             ((System.ComponentModel.ISupportInitialize)nudstock).EndInit();
-            pnlbottomproduct.ResumeLayout(false);
             ResumeLayout(false);
         }
 
